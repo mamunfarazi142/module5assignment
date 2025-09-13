@@ -5,27 +5,32 @@ abstract class Appliance {
 }
 
 class Fan extends Appliance {
+
+  @override
+  void turnOn() {
+    print('Fan is now running');
+  }
+
   @override
   void turnOff() {
     print('Fan has been turned on');
   }
 
-  @override
-  void turnOn() {
-    print('Fan has been turned Off');
-  }
+
 }
 
 class Light extends Appliance {
-  @override
-  void turnOff() {
-    print('Light has been turned on');
-  }
 
   @override
   void turnOn() {
-    print('Light has been turned Off');
+    print('Light is switched on');
   }
+
+  @override
+  void turnOff() {
+    print('Light has been turned off');
+  }
+
 }
 
 

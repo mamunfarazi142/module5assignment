@@ -4,14 +4,14 @@ import 'appliance.dart';
 
 void main(){
 
-  print("\n1 -- Instance of 'Book' class -- ");
+  print("\n1:. -- Instance of 'Book' class -- ");
   Books books1 = Books(title: "Physics", author: 'Mamun', price: 2000);
   Books books2 = Books(title: "Chemistry", author: 'Rahib', price: 1700);
   books1.display(discount: 10);
   print('----------------------');
   books2.display(discount: 15);
 
-  print("\n2 -- Instance of 'Employee' class -- ");
+  print("\n2:. -- Instance of 'Employee' class -- ");
 
   Manager manager = Manager(
     name: 'Mamun Farazi',
@@ -29,7 +29,7 @@ void main(){
   developer.display();
 
 
-  print("\n3 -- Instance of 'Appliance' class -- ");
+  print("\n3:. -- Instance of 'Appliance' class -- ");
 
   Fan fan1 = Fan();
   fan1.turnOn();
